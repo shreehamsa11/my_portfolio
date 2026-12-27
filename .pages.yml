@@ -1,0 +1,289 @@
+{
+  "media": {
+    "input": "public/images",
+    "public": "/images"
+  },
+  "content": [
+    {
+      "name": "site",
+      "label": "Ayuswan",
+      "type": "file",
+      "format": "json",
+      "path": "src/data/site.json",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "string"
+        },
+        {
+          "name": "headline",
+          "label": "Headline",
+          "type": "string"
+        },
+        {
+          "name": "focus",
+          "label": "Focus",
+          "type": "string"
+        },
+        {
+          "name": "intro",
+          "label": "Intro",
+          "type": "text"
+        },
+        {
+          "name": "bio",
+          "label": "Bio",
+          "type": "text"
+        },
+        {
+          "name": "location",
+          "label": "Location",
+          "type": "string"
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "string"
+        },
+        {
+          "name": "linkedin",
+          "label": "Linkedin",
+          "type": "string"
+        },
+        {
+          "name": "certifications",
+          "label": "Certifications",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "text"
+            },
+            {
+              "name": "image",
+              "label": "Image",
+              "type": "image"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "type": "string"
+            },
+            {
+              "name": "tags",
+              "label": "Tags",
+              "type": "string"
+            },
+            {
+              "name": "technology",
+              "label": "Technology",
+              "type": "string"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "Url",
+              "type": "string"
+            },
+            {
+              "name": "download",
+              "label": "Download",
+              "type": "file"
+            },
+            {
+              "name": "draft",
+              "label": "Draft",
+              "type": "boolean"
+            }
+          ]
+        },
+        {
+          "name": "projects",
+          "label": "Projects",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "text"
+            },
+            {
+              "name": "image",
+              "label": "Image",
+              "type": "image"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "type": "string"
+            },
+            {
+              "name": "tags",
+              "label": "Tags",
+              "type": "string"
+            },
+            {
+              "name": "technology",
+              "label": "Technology",
+              "type": "string"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "Url",
+              "type": "string"
+            },
+            {
+              "name": "download",
+              "label": "Download",
+              "type": "file"
+            },
+            {
+              "name": "draft",
+              "label": "Draft",
+              "type": "boolean"
+            }
+          ]
+        },
+        {
+          "name": "articles",
+          "label": "Articles",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "text"
+            },
+            {
+              "name": "image",
+              "label": "Image",
+              "type": "image"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "type": "string"
+            },
+            {
+              "name": "tags",
+              "label": "Tags",
+              "type": "string"
+            },
+            {
+              "name": "technology",
+              "label": "Technology",
+              "type": "string"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "Url",
+              "type": "string"
+            },
+            {
+              "name": "download",
+              "label": "Download",
+              "type": "file"
+            },
+            {
+              "name": "draft",
+              "label": "Draft",
+              "type": "boolean"
+            }
+          ]
+        },
+        {
+          "name": "videos",
+          "label": "Videos",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "text"
+            },
+            {
+              "name": "image",
+              "label": "Image",
+              "type": "image"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "type": "string"
+            },
+            {
+              "name": "tags",
+              "label": "Tags",
+              "type": "string"
+            },
+            {
+              "name": "technology",
+              "label": "Technology",
+              "type": "string"
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "Url",
+              "type": "string"
+            },
+            {
+              "name": "download",
+              "label": "Download",
+              "type": "file"
+            },
+            {
+              "name": "draft",
+              "label": "Draft",
+              "type": "boolean"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

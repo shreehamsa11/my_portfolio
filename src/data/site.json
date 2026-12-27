@@ -1,0 +1,48 @@
+{
+  "name": "Dr. Hamsashree Somayaji",
+  "headline": "Rooted in Ayurveda.",
+  "focus": "Focused on Women’s Health.",
+  "intro": "I’m Dr. Hamsashree Somayaji, an Ayurvedic OB-GYN specialist, practicing in Bengaluru, connecting with Ayurveda health-care seekers globally - online. My work unites traditional care, clinical research and responsible AI.",
+  "bio": "I believe that healthcare should go beyond treating a disease — it should focus on understanding the individual, addressing the underlying causes of illness and nurturing long-term well-being.",
+  "location": "Bengaluru, Karnataka",
+  "phone": "919113051349",
+  "linkedin": "https://www.linkedin.com/in/dr-hamsashree-somayaji",
+  "certifications": [
+    {
+      "title": "AI & digital healthcare",
+      "description": "Completed training in AI-assisted websites, generative marketing and advertising, CRM concepts, voice assistants, customer service, healthcare communication and workflow automation."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Menstrual health visit planner",
+      "description": "Help women prepare questions about cycle changes, pain and bleeding before a consultation. A printable checklist would keep personal notes on the patient’s own device.",
+      "technology": "Guided prompts · Local printing",
+      "status": "Concept",
+      "image": "/images/calendar.svg"
+    },
+    {
+      "title": "Postpartum education in your language",
+      "description": "Offer short audio guides on recovery, feeding and follow-up visits. Clinicians would review each translation before families could listen.",
+      "technology": "Multilingual text-to-speech · Clinical review",
+      "status": "Concept",
+      "image": "/images/voice.svg"
+    },
+    {
+      "title": "A multilingual reception assistant",
+      "description": "Answer routine questions about opening hours and route clinical enquiries to a person. No symptom assessment or call recording.",
+      "technology": "Voice recognition · Intent routing",
+      "status": "Concept",
+      "image": "/images/voice.svg"
+    },
+    {
+      "title": "Appointment reminders",
+      "description": "Explore opt-in reminders with neutral wording, minimal data and an easy way to stop messages.",
+      "technology": "CRM · Workflow automation",
+      "status": "Concept",
+      "image": "/images/calendar.svg"
+    }
+  ],
+  "articles": [],
+  "videos": []
+}
